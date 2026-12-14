@@ -1,0 +1,6 @@
+{
+  "name": "VoxShield",
+  "description": "AI-powered real-time voice cloning detection, acoustic forensics, and active call prevention workbench.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
